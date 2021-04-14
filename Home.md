@@ -4,8 +4,6 @@ Here you can find documentation for the addon.
 
 # Quick Start
 
-### *TODO* add images
-
 1. Select image to render effect to
 
 ![Select output image in upper part of UI](https://github.com/TheNumerus/blender-lensflaregen/blob/master/wiki_images/step1.png)
